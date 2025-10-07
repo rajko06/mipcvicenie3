@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.9.30)  7 OCT 2025 17:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.9.30)  7 OCT 2025 17:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -353,7 +353,7 @@ No file clanok.bbl.
 
 
 Package babel Info: 'slovak' activates 'slovak' shorthands.
-(babel)             Reported on input line 124.
+(babel)             Reported on input line 125.
 [2] (clanok.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
@@ -364,13 +364,13 @@ L3 programming layer <2025-09-02>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `clanok.out' has not changed.
-(rerunfilecheck)             Checksum: DCA731DA2FC82593BB099E907EB500F3;982.
+(rerunfilecheck)             Checksum: 2EE05E251F69178152B961D3D2CAFD5B;1140.
  ) 
 Here is how much of TeX's memory you used:
- 10190 strings out of 468130
- 160618 string characters out of 5430633
- 581557 words of memory out of 5000000
- 38678 multiletter control sequences out of 15000+600000
+ 10193 strings out of 468130
+ 160654 string characters out of 5430633
+ 581604 words of memory out of 5000000
+ 38680 multiletter control sequences out of 15000+600000
  640163 words of font info for 71 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,8n,79p,342b,560s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -394,9 +394,9 @@ dpi600\csr9.pk> <C:\Users\rajko\AppData\Local\MiKTeX\fonts/pk/ljfour/public/csf
 onts/dpi600\csr12.pk> <C:\Users\rajko\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
 ppen/ec/dpi600\tcrm1200.pk> <C:\Users\rajko\AppData\Local\MiKTeX\fonts/pk/ljfou
 r/public/csfonts/dpi600\csr17.pk>
-Output written on clanok.pdf (2 pages, 112631 bytes).
+Output written on clanok.pdf (2 pages, 113926 bytes).
 PDF statistics:
- 419 PDF objects out of 1000 (max. 8388607)
- 18 named destinations out of 1000 (max. 500000)
- 65 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 426 PDF objects out of 1000 (max. 8388607)
+ 19 named destinations out of 1000 (max. 500000)
+ 73 words of extra memory for PDF output out of 10000 (max. 10000000)
 
